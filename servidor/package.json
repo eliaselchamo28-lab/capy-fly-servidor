@@ -1,0 +1,12 @@
+{
+  "name": "capy-fly-servidor",
+  "version": "1.0.0",
+  "description": "Servidor de partidas multijugador de Capy Fly",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
